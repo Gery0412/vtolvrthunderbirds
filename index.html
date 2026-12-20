@@ -120,7 +120,7 @@
 
       background: linear-gradient(90deg, rgba(0,0,0,.86) 0%, rgba(0,0,0,.48) 55%, rgba(0,0,0,.35) 100%),
 
-                  linear-gradient(0deg, var(--bg), transparent 35%), url("img1.png") center/cover no-repeat;
+                  linear-gradient(0deg, var(--bg), transparent 35%);
 
     }
 
@@ -190,7 +190,7 @@
 
     .intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 60px; align-items: center; }
 
-    .intro-visual { min-height: 430px; position: relative; background: linear-gradient(0deg, rgba(0,0,0,.55), transparent), url("img2.jpg") center/cover; }
+    .intro-visual { min-height: 430px; position: relative; background: linear-gradient(0deg, rgba(0,0,0,.55), transparent); }
 
     .intro-visual::before { content: "94"; position: absolute; right: 20px; bottom: -35px; font: 900 clamp(130px, 19vw, 230px)/1 "Barlow Condensed"; color: rgba(255,255,255,.12); }
 
@@ -210,7 +210,7 @@
 
     .feature span { color: var(--muted); font-size: 9px; text-transform: uppercase; letter-spacing: .12em; }
 
-    .join-band { background: linear-gradient(110deg, rgba(0,0,0,.94), rgba(0,0,0,.62)); border-block: 1px solid rgba(227,38,54,.35); }
+    .join-band { background: linear-gradient(110deg, rgba(0,0,0,.94), rgba(0,0,0,.62)), url("heropic.png") center/cover no-repeat; border-block: 1px solid rgba(227,38,54,.35); }
 
     .join-band .section-wrap { display: flex; align-items: center; justify-content: space-between; gap: 35px; }
 
@@ -250,7 +250,7 @@
 
     .demo-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 55px; align-items: center; }
 
-    .demo-image { min-height: 390px; background: linear-gradient(0deg, rgba(0,0,0,.1), rgba(0,0,0,.1)), url("img4.jpg") center/cover; position: relative; }
+    .demo-image { min-height: 390px; background: linear-gradient(0deg, rgba(0,0,0,.1), rgba(0,0,0,.1)); position: relative; }
 
     .demo-image::after { content: "SV"; position: absolute; right: 15px; bottom: -25px; color: rgba(255,255,255,.15); font: 900 180px/.8 "Barlow Condensed"; }
 
@@ -418,6 +418,10 @@
 
     }
 
+    .bottomband {
+      background: linear-gradient(110deg, rgba(0,0,0,.62), rgba(0,0,0,.94))
+    }
+
   </style>
 
 </head>
@@ -498,15 +502,15 @@
 
           <article class="member-card reveal">
 
-            <div class="member-photo"><img src="brisket.png" alt="VALVRYN" loading="lazy"></div>
+            <div class="member-photo"><img src="ducky.png" alt="Lead" loading="lazy"></div>
 
-            <div class="member-info"><h3>BRISKET</h3><div class="callsign">“Falcon”</div><div class="member-role">Lead</div><p></p></div>
+            <div class="member-info"><h3>Duckyboy</h3><div class="callsign">"-"</div><div class="member-role">Lead</div><p></p></div>
 
           </article>
 
           <article class="member-card reveal">
 
-            <div class="member-photo"><img src="gery.jpg" alt="Gery" loading="lazy"></div>
+            <div class="member-photo"><img src="gery.jpg" alt="Left Wing" loading="lazy"></div>
 
             <div class="member-info"><h3>Gery</h3><div class="callsign">“Gamble”</div><div class="member-role">Left Wing</div><p></p></div>
 
@@ -514,57 +518,57 @@
 
           <article class="member-card reveal">
 
-            <div class="member-photo"><img src="prociten.png" alt="Right Wing" loading="lazy"></div>
+            <div class="member-photo"><img src="vix.png" alt="Right Wing" loading="lazy"></div>
 
-            <div class="member-info"><h3>Prociten</h3><div class="callsign">“Shark”</div><div class="member-role">Right Wing</div><p></p></div>
-
-          </article>
-
-          <article class="member-card reveal">
-
-            <div class="member-photo"><img src="vix.png" alt="Slot" loading="lazy"></div>
-
-            <div class="member-info"><h3>Vix</h3><div class="callsign">"Vapor"</div><div class="member-role">Slot</div><p></p></div>
+            <div class="member-info"><h3>Vix</h3><div class="callsign">"Vapor"</div><div class="member-role">Right Wing</div><p></p></div>
 
           </article>
 
           <article class="member-card reveal">
 
-            <div class="member-photo"><img src="speccs.png" alt="Lead Solo" loading="lazy"></div>
+            <div class="member-photo"><img src="nory.png" alt="Slot" loading="lazy"></div>
 
-            <div class="member-info"><h3>SPECCS</h3><div class="callsign">X</div><div class="member-role">Solo Lead</div><p></p></div>
-
-          </article>
-
-          <article class="member-card reveal">
-
-            <div class="member-photo"><img src="luke.png" alt="Opposing Solo" loading="lazy"></div>
-
-            <div class="member-info"><h3>Luke</h3><div class="callsign">X</div><div class="member-role">Solo Wingman</div><p></p></div>
+            <div class="member-info"><h3>Nory</h3><div class="callsign">"Risky"</div><div class="member-role">Slot</div><p></p></div>
 
           </article>
 
           <article class="member-card reveal">
 
-            <div class="member-photo"><img src="ham.png" alt="Main Reserve" loading="lazy"></div>
+            <div class="member-photo"><img src="luke.png" alt="Lead Solo" loading="lazy"></div>
 
-            <div class="member-info"><h3>Ham</h3><div class="callsign">X</div><div class="member-role">Main Reserve</div><p></p></div>
-
-          </article>
-
-          <article class="member-card reveal">
-
-            <div class="member-photo"><img src="nory.png" alt="Announcer" loading="lazy"></div>
-
-            <div class="member-info"><h3>Nory</h3><div class="callsign">"Risky"</div><div class="member-role">Announcer</div><p></p></div>
+            <div class="member-info"><h3>Luke</h3><div class="callsign">"-"</div><div class="member-role">Lead Solo</div><p></p></div>
 
           </article>
 
           <article class="member-card reveal">
 
-            <div class="member-photo"><img src="jaxson.png" alt="Reserve" loading="lazy"></div>
+            <div class="member-photo"><img src="oxy.png" alt="Opposing Solo" loading="lazy"></div>
 
-            <div class="member-info"><h3>Jaxson</h3><div class="callsign">"Tech"</div><div class="member-role">Reserve</div><p></p></div>
+            <div class="member-info"><h3>Oxy</h3><div class="callsign">"Gru"</div><div class="member-role">Opposing Solo</div><p></p></div>
+
+          </article>
+
+          <article class="member-card reveal">
+
+            <div class="member-photo"><img src="alex.png" alt="Media Team" loading="lazy"></div>
+
+            <div class="member-info"><h3>Alex</h3><div class="callsign">"-"</div><div class="member-role">Media Team</div><p></p></div>
+
+          </article>
+
+          <article class="member-card reveal">
+
+            <div class="member-photo"><img src="x.png" alt="TBD" loading="lazy"></div>
+
+            <div class="member-info"><h3>TBD</h3><div class="callsign">TBD</div><div class="member-role">TBD</div><p></p></div>
+
+          </article>
+
+          <article class="member-card reveal">
+
+            <div class="member-photo"><img src="x.png" alt="TBD" loading="lazy"></div>
+
+            <div class="member-info"><h3>TBD</h3><div class="callsign">TBD</div><div class="member-role">TBD</div><p></p></div>
 
           </article>
 
@@ -614,13 +618,13 @@
 
         <div class="gallery-grid">
 
-          <button class="gallery-item reveal" data-gallery="0" aria-label="Open gallery image 1"><img src="img5.jpg" alt="Picture" loading="lazy"></button>
+          <button class="gallery-item reveal" data-gallery="0" aria-label="Open gallery image 1"><img src="image1.png" alt="Picture" loading="lazy"></button>
 
-          <button class="gallery-item reveal" data-gallery="1" aria-label="Open gallery image 2"><img src="img6.jpg" alt="Picture" loading="lazy"></button>
+          <button class="gallery-item reveal" data-gallery="1" aria-label="Open gallery image 2"><img src="image2.png" alt="Picture" loading="lazy"></button>
 
-          <button class="gallery-item reveal" data-gallery="2" aria-label="Open gallery image 3"><img src="img7.png" alt="Picture" loading="lazy"></button>
+          <button class="gallery-item reveal" data-gallery="2" aria-label="Open gallery image 3"><img src="image3.png" alt="Picture" loading="lazy"></button>
 
-          <button class="gallery-item reveal" data-gallery="3" aria-label="Open gallery image 4"><img src="img8.jpg" alt="Picture" loading="lazy"></button>
+          <button class="gallery-item reveal" data-gallery="3" aria-label="Open gallery image 4"><img src="image4.png" alt="Picture" loading="lazy"></button>
 
         </div>
 
@@ -678,7 +682,7 @@
 
 
 
-  <footer><span>© 2026 Thunderbirds | Made by Gery</span></footer>
+  <div class="bottomband"><footer><span>© 2026 Thunderbirds | Made by Gery</span></footer></div>
 
   <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
 
